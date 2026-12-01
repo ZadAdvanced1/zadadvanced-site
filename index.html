@@ -3,29 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZAD ADVANCED COMPANY | Coming Soon</title>
+<title>ZAD ADVANCED | Coming Soon</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f6f8fc 0%,#e6ecf7 100%);font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:#1d2a5b;text-align:center;padding:24px}
-  .card{background:#fff;max-width:640px;width:100%;padding:48px 32px;border-radius:20px;box-shadow:0 10px 40px rgba(29,42,91,.12);border-top:6px solid #f26b1d}
-  img{width:150px;height:auto;margin-bottom:24px}
-  h1{font-size:28px;margin-bottom:6px}
-  h2{font-size:26px;margin-bottom:24px;direction:rtl}
-  p{font-size:17px;line-height:1.7;color:#4a557f}
-  .ar{direction:rtl;margin-top:10px}
-  .line{width:70px;height:4px;background:#f26b1d;margin:24px auto;border-radius:2px}
-  .tag{font-size:14px;color:#8a93b3;margin-top:28px}
+  html,body{height:100%}
+  body{min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:#fff;text-align:center;padding:24px;background:#1d2a5b url("bg.jpg") center/cover no-repeat fixed}
+  body::before{content:"";position:fixed;inset:0;background:rgba(24,34,86,.55)}
+  .card{position:relative;max-width:680px;width:100%;padding:44px 30px}
+  .logo{background:#fff;display:inline-block;padding:10px 18px;border-radius:14px;margin-bottom:28px}
+  .logo img{width:120px;height:auto;display:block}
+  h1{font-size:34px;line-height:1.25;margin-bottom:10px;letter-spacing:.3px}
+  h2{font-size:32px;direction:rtl;margin-bottom:22px}
+  .line{width:80px;height:4px;background:#f26b1d;margin:0 auto 22px;border-radius:2px}
+  p{font-size:19px;line-height:1.7;color:#e8ecf8}
+  .ar{direction:rtl;margin-top:6px}
+  .soon{display:inline-block;margin-top:30px;padding:10px 28px;border:2px solid #f26b1d;border-radius:30px;font-weight:600;letter-spacing:1px;color:#fff}
+  @media(max-width:520px){h1{font-size:26px}h2{font-size:25px}p{font-size:17px}}
 </style>
 </head>
 <body>
   <div class="card">
-    <img src="logo.jpg" alt="ZAD ADVANCED COMPANY">
-    <h1>Our new website is coming soon</h1>
-    <h2>موقعنا الإلكتروني الجديد قريباً</h2>
+    <div class="logo"><img src="logo.jpg" alt="ZAD ADVANCED"></div>
+    <h1>Something great is being built</h1>
+    <h2>نبني شيئاً مميزاً</h2>
     <div class="line"></div>
-    <p>ZAD ADVANCED COMPANY provides IT solutions: networks, security, CCTV, access control and more.</p>
-    <p class="ar">نقدم حلول تقنية المعلومات: الشبكات، الأمن، كاميرات المراقبة، التحكم في الدخول وأكثر.</p>
-    <p class="tag">Stronger Networks. A Smarter Tomorrow.</p>
+    <p>Our new website is coming soon.</p>
+    <p class="ar">موقعنا الإلكتروني الجديد قريباً.</p>
+    <div class="soon">COMING SOON &nbsp;|&nbsp; قريباً</div>
   </div>
 </body>
 </html>
